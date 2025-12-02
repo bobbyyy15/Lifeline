@@ -1,0 +1,43 @@
+name: lifeline_app
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Retained for modern Flutter compatibility
+
+# Dependencies specify other packages that your package needs in order to work.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  cupertino_icons: ^1.0.8
+
+  # --- CRITICAL: Firebase Packages (Required by Rubric) ---
+  firebase_core: ^2.27.1    # Required for Firebase initialization (main.dart)
+  firebase_auth: ^4.17.9    # Required for Login/Registration (firebase_service)
+  cloud_firestore: ^4.15.9  # Required for saving user data (firebase_service)
+
+  # --- CRITICAL: State Management ---
+  provider: ^6.1.2          # Required for passing FirebaseService to screens
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0 # Updated lints version for compatibility
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  uses-material-design: true
+
+  # --- CRITICAL: Asset Declaration ---
+  # This section ensures the app can find the background image.
+  assets:
+    - assets/images/ # Declares the entire folder for the background image (safety_bg.jpg)

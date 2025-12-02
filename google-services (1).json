@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "856059462830",
+    "project_id": "life-line-e6db2",
+    "storage_bucket": "life-line-e6db2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856059462830:android:72fbef70716711fbb7993f",
+        "android_client_info": {
+          "package_name": "life.line"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxKaU5WnnFxTbQuITw8zKreDhTSb7bVdk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
